@@ -8,6 +8,7 @@
 
 ## 트러블슈팅
 - [archify finalize가 Windows에서 실패 (lstat dev=0)](troubleshooting/archify-windows-shim.md)
+- [docker run으로 Redis를 띄우면 앱이 못 붙는다](troubleshooting/redis-docker-run-vs-compose.md)
 
 ## 사용법
 - [archify로 프로젝트 아키텍처 다이어그램 만들기 (요청문)](usage/archify-architecture.md)
